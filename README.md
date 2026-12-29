@@ -1,41 +1,43 @@
-# 👨‍💻 João Magalhães | Software Engineer
+# João Pedro Magalhães
 
-Desenvolvedor focado no ecossistema Java/Spring, com grande interesse em arquitetura de software e sistemas de alta performance. Atualmente, busco aprimorar meus conhecimentos em soluções escaláveis e boas práticas de engenharia de software
+**Java Full Stack Developer** (Spring Boot and Angular) · Fortaleza, Brazil (UTC-3) · open to junior roles, remote or local
 
----
+[Portfolio](https://joaomagh.pages.dev/en/) · [LinkedIn](https://linkedin.com/in/joaomagh) · [joaomagdev@gmail.com](mailto:joaomagdev@gmail.com)
 
-## 🛠️ Stack Tecnológica
+## Projects
 
-| Camada | Tecnologias Dominadas |
-| :--- | :--- |
-| **Backend** | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white)  |
-| **Frontend** | ![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)  |
-| **Infra & Cloud** | ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) |
-| **Ferramentas** | ![Git](https://img.shields.io/badge/-Git-F05033?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Maven](https://img.shields.io/badge/-Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) |
+### ingressos.dev: ticketing for tech events
+[Live demo](https://ingressos.138-2-243-253.sslip.io) · [Code](https://github.com/Joaomagh/ingressos)
 
----
+The last seat cannot be sold twice: a conditional `UPDATE` lets the database decide. A [test](https://github.com/Joaomagh/ingressos/blob/main/backend/src/test/java/dev/ingressos/pedidos/PedidoIT.java) sends 40 concurrent buyers after 5 seats and checks that exactly 5 get one.
 
-## 📂 Projetos Selecionados
+Java 21 · Spring Boot 4 · PostgreSQL · Angular 22 · Testcontainers · Playwright
 
-### [Petdoc Showcase](https://github.com/Joaomagh/Petdoc-showcase)
-* **Desafio:** Carteira de vacinação digital para pets com foco em escalabilidade e deploy real.
-* **Stack:** Aplicação **Full Stack** (Java/Spring Boot + Vue.js) com deploy automatizado na **AWS**.
-* **Destaque:** Demonstra a capacidade de levar uma solução do código à produção em ambiente cloud.
+### CredPay: billing for freelancers and small businesses
+[Live demo](https://credpay.joaomagdev.workers.dev) · [Code](https://github.com/Joaomagh/credpay)
 
-### [Parallel Algorithm Benchmark](https://github.com/joaoma/parallel-benchmark)
-* **Desafio:** Comparação de performance entre processamento sequencial e multithreaded.
-* **Destaque:** Demonstra proficiência em **concorrência Java** e otimização de hardware para tarefas de alta demanda (CPU/GPU).
+Retrying a request with the same idempotency key does not create a duplicate charge. It also offers a simulated payment API that ingressos.dev consumes.
 
----
+Java 21 · Spring Boot 4 · Spring Security · PostgreSQL · Angular 22
 
-## 📫 Conecte-se comigo
+### PetDoc: digital vaccination records for pets
+[Live demo](https://petdoc.138-2-243-253.sslip.io) · [Code](https://github.com/Joaomagh/petdoc)
 
-<p align="left">
-  <a href="https://linkedin.com/in/joaomagh" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:joaomagdev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+Built by a team of three as our capstone project. I later moved it on my own to an Angular frontend, deployed it to Oracle Cloud and added end-to-end tests to CI. Try it without signing up.
 
+Java 21 · Spring Boot 3 · PostgreSQL · Angular 22 · Docker
+
+## Experience
+
+**Java Developer, Ceará State Court of Justice (TJCE)**, 2026, remote
+- Cut a slow delete operation from 82.9 s to under 0.5 s in local tests.
+- Added support for Brazil's new alphanumeric company ID (CNPJ) in 3 systems.
+- Built REST APIs and screens with Spring Boot and Angular, and maintained Java EE applications.
+
+## Education
+
+B.Sc. in Computer Science, University of Fortaleza (UNIFOR), 2026
+
+## Stack
+
+Java, Spring Boot, Java EE, SQL (PostgreSQL, Oracle), REST APIs, Angular, TypeScript, JUnit, Docker, GitHub Actions, Jenkins
