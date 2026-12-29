@@ -23,7 +23,7 @@ Java 21 · Spring Boot 4 · Spring Security · PostgreSQL · Angular 22
 ### PetDoc: digital vaccination records for pets
 [Live demo](https://petdoc.138-2-243-253.sslip.io) · [Code](https://github.com/Joaomagh/petdoc)
 
-Built by a team of three as our capstone project. I later moved it on my own to an Angular frontend, deployed it to Oracle Cloud and added end-to-end tests to CI. Try it without signing up.
+Built by a team of two as our capstone project. I later moved it on my own to an Angular frontend, deployed it to Oracle Cloud and added end-to-end tests to CI. Try it without signing up.
 
 Java 21 · Spring Boot 3 · PostgreSQL · Angular 22 · Docker
 
